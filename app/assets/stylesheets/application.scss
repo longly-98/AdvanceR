@@ -9,3 +9,6 @@
  * Consider organizing styles into separate files for maintainability.
  */
 @import "bootstrap";
+
+@import "./base/variable";
+@import "./partials/layouts/navigation";
