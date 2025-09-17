@@ -20,7 +20,7 @@ gem "jbuilder"
 gem "bootstrap", "~> 5.3.0"
 gem "jquery-rails"
 gem "dartsass-rails"
-
+gem "bootstrap_form"
 gem "devise"
 
 
