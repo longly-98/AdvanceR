@@ -13,4 +13,6 @@
 @import "./base/variable";
 @import "./partials/layouts/navigation";
 @import "./partials/signup";
-@import "./base/default"
+@import "./base/default";
+@import "./responsive/desktop.scss";
+@import "./responsive/mobile.scss"

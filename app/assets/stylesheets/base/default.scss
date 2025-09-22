@@ -32,3 +32,13 @@ a:hover, a:active, a:link, a:visited {
 .control-label {
   display: none;
 }
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container-form > .row {
+  justify-content: center;
+}
