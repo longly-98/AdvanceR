@@ -1,35 +1,5 @@
 <div class=" navbar-collapse justify-content-end" id="navbar-collapsible-content">
   <ul class="nav navbar-nav">
-    <% if user_signed_in? %>
-      <!-- Dropdown menu -->
-      <li class="nav-item dropdown pc-menu">
-        <a class="nav-link dropdown-toggle" href="#" id="user-settings" role="button"
-           data-bs-toggle="dropdown" aria-expanded="false">
-          <span id="user-name"><%= current_user.name %></span>
-        </a>
-        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="user-settings">
-          <li><%= link_to 'Edit Profile', edit_user_registration_path, class: "dropdown-item" %></li>
-          <li>
-            <%= link_to 'Log out', destroy_user_session_path,
-                        data: { turbo_method: :delete },
-                        class: "dropdown-item" %>
-          </li>
-        </ul>
-      </li>
-
-      <!-- Mobile-only menu (show with CSS media queries) -->
-      <li class="nav-item mobile-menu">
-        <%= link_to 'Edit Profile', edit_user_registration_path, class: "nav-link" %>
-      </li>
-      <li class="nav-item mobile-menu">
-        <%= link_to 'Log out', destroy_user_session_path,
-                    data: { turbo_method: :delete },
-                    class: "nav-link" %>
-      </li>
-
-    <% else %>
-      <li class="nav-item"><%= link_to 'Login', login_path, class: "nav-link" %></li>
-      <li class="nav-item"><%= link_to 'Signup', signup_path, class: "nav-link" %></li>
-    <% end %>
+   <%= render collapsible_links_partial_path %>
   </ul>
 </div>
