@@ -70,6 +70,6 @@ group :test do
   gem "rspec-rails"
   gem "factory_bot_rails"
   gem "headless"
-  gem "database_cleaner"
+  gem "database_cleaner-active_record"
   gem "rails-controller-testing"
 end

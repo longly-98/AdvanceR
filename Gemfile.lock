@@ -106,8 +106,6 @@ GEM
     dartsass-rails (0.5.1)
       railties (>= 6.0.0)
       sass-embedded (~> 1.63)
-    database_cleaner (2.1.0)
-      database_cleaner-active_record (>= 2, < 3)
     database_cleaner-active_record (2.2.2)
       activerecord (>= 5.a)
       database_cleaner-core (~> 2.0)
@@ -450,7 +448,7 @@ DEPENDENCIES
   brakeman
   capybara
   dartsass-rails
-  database_cleaner
+  database_cleaner-active_record
   debug
   devise
   factory_bot_rails

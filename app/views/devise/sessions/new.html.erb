@@ -26,3 +26,14 @@
     </div>
   </div> 
 </div>
+<% if resource.errors.any? %>
+  <div class="error-messages" style="color: red;">
+    <% resource.errors.full_messages.each do |msg| %>
+      <p><%= msg %></p>
+    <% end %>
+  </div>
+<% end %>
+
+<% if flash[:alert] %>
+  <p style="color: red;"><%= flash[:alert] %></p>
+<% end %>
