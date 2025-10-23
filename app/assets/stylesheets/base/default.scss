@@ -42,3 +42,8 @@ a:hover, a:active, a:link, a:visited {
 .container-form > .row {
   justify-content: center;
 }
+
+#feed {
+  display: flex;
+  flex-wrap: wrap;
+}
