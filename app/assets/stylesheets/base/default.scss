@@ -43,7 +43,7 @@ a:hover, a:active, a:link, a:visited {
   justify-content: center;
 }
 
-#feed {
-  display: flex;
-  flex-wrap: wrap;
+.login-button, .sign-up-button {
+  background-color: $navbarColor;
+  color: white !important;
 }
