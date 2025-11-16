@@ -62,6 +62,8 @@ RSpec.configure do |config|
   config.before(:each, type: :feature) do
     Capybara.reset_sessions!
   end
+
+  config.before(:each) { Faker::UniqueGenerator.clear }
   # You can uncomment this line to turn off ActiveRecord support entirely.
   # config.use_active_record = false
 

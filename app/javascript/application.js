@@ -3,5 +3,6 @@ import "@popperjs/core"
 import "bootstrap"
 import "@hotwired/turbo-rails"
 import "jquery"
+window.$ = window.jQuery = jQuery
 import "posts/style"
 import "posts/modal"

@@ -2,7 +2,8 @@ require "rails_helper"
 
 RSpec.feature "User visit single post", type: :feature do
   let(:user) { create(:user) }
-  let(:post) { create(:post) }
+  let(:category) { create(:category, branch: "hobby") }
+  let(:post) { create(:post, category: category) }
 
   scenario "user visits a single post page", js: true do
     post
